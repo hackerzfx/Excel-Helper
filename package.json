@@ -14,7 +14,7 @@
     "express": "^4.21.2"
   },
   "devDependencies": {
-    "electron": "^33.0.0"
+    "electron": "^42.11.16"
   },
   "build": {
     "appId": "com.excelhelper.app",
